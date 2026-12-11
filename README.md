@@ -13,6 +13,9 @@ and what that means for the agents built on top of them.
 
 **Notes**
 
+- [Looking for Structure in the Activation Space of a GPT-2-Style Transformer](https://alatip.github.io/activation-space-structure/) · [doi](https://doi.org/10.5281/zenodo.25085600)
+- [Repairing One Step in the Weights](https://alatip.github.io/repair-the-step/) · [doi](https://doi.org/10.5281/zenodo.24163236)
+- [What Is Hard for LLMs, Part 2: Optimization Instead of an Answer (Interim Results)](https://alatip.github.io/what-is-hard-for-llms-2/) · [doi](https://doi.org/10.5281/zenodo.24011976)
 - [What Is Hard for LLMs in Our Problem Sets: Interim Results](https://alatip.github.io/what-is-hard-for-llms/) · [doi](https://doi.org/10.5281/zenodo.23805124)
 - [What an Unreliable Verifier Collects](https://alatip.github.io/what-an-unreliable-verifier-collects/) · [doi](https://doi.org/10.5281/zenodo.23336060)
 - [Agents with Tools Fail Together](https://alatip.github.io/agents-fail-together/) · [doi](https://doi.org/10.5281/zenodo.23299738)
